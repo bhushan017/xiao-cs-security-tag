@@ -1,0 +1,11 @@
+# Zephyr / west build artifacts
+build/
+**/build/
+*.hex
+*.bin
+*.elf
+*.map
+
+# Editor / OS
+.DS_Store
+*.swp
